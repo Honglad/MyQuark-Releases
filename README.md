@@ -41,8 +41,8 @@
 <p align="center">
   <img src="assets/screenshots/download.png" alt="多线程极速下载" width="860">
 </p>
-
 <p align="center"><sub>支持多线程极速下载，轻松跑满权益速度上限</sub></p>
+
 | 网盘文件管理 | 专业视频播放 |
 | :---: | :---: |
 | ![网盘文件管理](assets/screenshots/files.jpg) | ![专业视频播放](assets/screenshots/player.jpg) |
